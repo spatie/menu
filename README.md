@@ -18,7 +18,7 @@ The `spatie/menu` package provides a fluent interface to build menus of any size
 
 If you're looking for a more flexible and renderless solution, maybe our spiritual successor [Laravel Navigation](https://github.com/spatie/laravel-navigation) is what you're looking for.
 
-Documentation is available at https://docs.spatie.be/menu.
+Documentation is available at https://spatie.be/docs/menu.
 
 Upgrading from version 1? There's a [guide](https://github.com/spatie/menu#upgrading-to-20) for that!
 
@@ -185,7 +185,7 @@ composer require spatie/menu
 
 ## Usage
 
-Documentation is available at https://docs.spatie.be/menu.
+Documentation is available at https://spatie.be/docs/menu.
 
 ## Upgrading to 2.0
 
